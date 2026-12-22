@@ -1,0 +1,8 @@
+services:
+  - type: web
+    runtime: static
+    name: voz-local-v2-1-7
+    branch: main
+    buildCommand: >-
+      test -f index.html && test -f article.html && test -f about.html && test -f css/custom.css && test -f js/script.js && test -f img/favicon.png && test -f css/fonts/playfair-bold.woff
+    staticPublishPath: .
