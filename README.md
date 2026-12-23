@@ -1,4 +1,4 @@
-# Voz Local — v2.1.5 | Deploy Fix
+# Voz Local — v2.1.7 | News Update
 
 Portal de notícias local do Grupo J (Theo, Victoria e Giulia), da disciplina de Desenvolvimento Web Front-End. HTML5, CSS3, Fomantic UI 2.9.4 (CDN) e JavaScript Vanilla. Sem back-end próprio.
 
@@ -10,7 +10,7 @@ Abra a pasta que contém index.html no VS Code e use o Live Server. Não é nece
 2. No GitHub, abra o novo repositório na branch main. Use Add file > Upload files; arraste os arquivos e as pastas de dentro da extração (não arraste o ZIP nem a pasta externa). Faça o commit. Confira que index.html está na raiz do repositório.
 3. No Render, selecione New > Static Site e conecte o novo repositório.
 4. Branch: main. Root Directory: vazio. Build Command: `test -f index.html && test -f article.html && test -f about.html && test -f css/custom.css && test -f js/script.js && test -f img/favicon.png && test -f css/fonts/playfair-bold.woff`. Publish Directory: `.`. O comando apenas confirma arquivos essenciais; não instala dependências nem compila nada.
-5. Clique em Deploy Static Site. Após o deploy, abra a URL do novo serviço e confira o rodapé v2.1.5. Se necessário, pressione Ctrl+F5.
+5. Clique em Deploy Static Site. Após o deploy, abra a URL do novo serviço e confira o rodapé v2.1.7. Se necessário, pressione Ctrl+F5.
 
 O render.yaml também permite criar o Static Site via Blueprint, com essas mesmas configurações. Não use Web Service, npm install, Start Command ou variáveis de e-mail. Se o comando de build falhar, confira se os arquivos e subpastas chegaram à raiz do GitHub com os nomes corretos. Preserve o serviço antigo até confirmar o novo.
 
@@ -22,6 +22,18 @@ O render.yaml também permite criar o Static Site via Blueprint, com essas mesma
 - js/script.js: notícias iniciais e interações.
 - img/: imagens e favicon.
 - css/fonts/: fonte Playfair Display local (OFL); licença incluída.
+
+## News Update (v2.1.7)
+- Cinco novas matérias baseadas nos PDFs enviados, com suas imagens: Cidade (ativismo), Cultura (Natal dos Sonhos), Esporte (Copa Maria Bonita e Florenilson Amaral) e Educação (ALIP).
+- As novas matérias recebem a data de inclusão no portal (22/12/2026), pois os PDFs não informam claramente a data de publicação original. Os textos mantêm as datas dos eventos quando informadas, sem atribuir links ou veículos não confirmados.
+- Foto aérea de Piripiri adicionada à página Sobre, sem corte. Mantidas as notícias anteriores, filtros, carrossel, tema e contato.
+- A editoria Esporte passa a ter duas notícias. Não é preciso alterar o serviço no Render.
+
+## Contact Fix (v2.1.6)
+- Endpoint Formspree confirmado no HTML: https://formspree.io/f/xrpkknwa.
+- Envio assíncrono com fetch, sem navegação para o Formspree, registrado antes das demais funcionalidades da página.
+- Botão só é ativado após o registro do evento; confirmação e erros aparecem no próprio formulário e em toast, sem apagar a mensagem em caso de erro.
+- CSS e JavaScript versionados para evitar cache da versão anterior. Não é necessário mudar a configuração do Static Site.
 
 ## Deploy Fix (v2.1.5)
 - ZIP com arquivos na raiz, sem pasta intermediária; configuração estática do Render com verificação dos arquivos essenciais.
@@ -74,4 +86,4 @@ O render.yaml também permite criar o Static Site via Blueprint, com essas mesma
 - Formulário de contato via Formspree, em segundo plano, sem abrir uma nova aba.
 
 ## Conteúdo e limitações
-As notícias publicadas e exclusões são locais a cada origem e navegador; não são compartilhadas com outros usuários. Comentários duram enquanto a página permanece aberta. Edição de notícias iniciais: altere INITIAL_NEWS em js/script.js, usando um ID exclusivo por nova notícia. O formulário Formspree depende da conta, rede e configuração do serviço. O envio real deve ser testado pelo responsável pelo formulário. A previsão do tempo é ilustrativa/estática. Antes da entrega, preencher fotos, biografias, contatos autorizados dos autores, história da cidade e banners regionais; inserir notícia de Esporte. Os nomes do grupo foram preenchidos, sem inventar informações pessoais. Os cartões agora apontam ao formulário de contato até que links reais e autorizados sejam fornecidos. Preserve a versão antiga como backup.
+As notícias publicadas e exclusões são locais a cada origem e navegador; não são compartilhadas com outros usuários. Comentários duram enquanto a página permanece aberta. Edição de notícias iniciais: altere INITIAL_NEWS em js/script.js, usando um ID exclusivo por nova notícia. O formulário Formspree depende da conta, rede e configuração do serviço. O envio real deve ser testado pelo responsável pelo formulário. A previsão do tempo é ilustrativa/estática. Antes da entrega, preencher fotos, biografias, contatos autorizados dos autores, história da cidade e banners regionais.  Os nomes do grupo foram preenchidos, sem inventar informações pessoais. Os cartões agora apontam ao formulário de contato até que links reais e autorizados sejam fornecidos. Preserve a versão antiga como backup.
